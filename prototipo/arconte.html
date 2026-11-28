@@ -4,9 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="./assets/logo-arconte.png">
   <title>Arconte — Gerenciador de Campanhas</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap');
 
     :root {
       --bg: #171513;
@@ -84,27 +85,42 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .logo {
-      width: 90px;
-      height: 90px;
-      color: #b8a2df;
+    .brand .logo {
+      width: 78px !important;
+      height: 78px !important;
+      min-width: 78px;
+      flex-shrink: 0;
       display: grid;
       place-items: center;
-      font-family: Cinzel, serif;
-      font-size: 11px;
-      flex-shrink: 0;
-      /* background: rgba(0, 0, 0, .2); */
     }
 
-    .logo img {
+    .brand .logo img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      max-width: none;
+      max-height: none;
+      object-fit: contain;
       border: none;
     }
 
+    .login-brand {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .login-brand .login-logo {
+      display: block;
+      width: 300px !important;
+      height: 300px !important;
+      max-width: none !important;
+      max-height: none !important;
+      object-fit: contain;
+      margin: 0 auto 15px;
+      filter: drop-shadow(0 0 30px rgba(167, 139, 218, .4));
+    }
+
     .brand h1 {
-      font-family: Cinzel, serif;
+      font-family: Cinzel;
       color: var(--purple);
       font-size: 23px;
       margin: 0;
@@ -616,6 +632,153 @@
       font-size: 12px;
     }
 
+    /* TELA DE LOGIN */
+
+    .hidden {
+      display: none !important;
+    }
+
+    .login-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+
+      background:
+        linear-gradient(rgba(20, 17, 15, .72), rgba(20, 17, 15, .82)),
+        url("assets/sidebar-arconte.jpg");
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 410px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 34px 38px 24px;
+      box-shadow: 0 15px 50px rgba(0, 0, 0, .45);
+    }
+
+    .login-brand {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .login-logo {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 18px;
+
+      filter: drop-shadow(0 0 18px rgba(167, 139, 218, .35));
+    }
+
+    .login-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .login-brand h1 {
+      font-family: Cinzel, serif;
+      font-size: 27px;
+      letter-spacing: 3px;
+      color: var(--purple);
+      margin: 0;
+    }
+
+    .login-brand p {
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .login-container h2 {
+      font-size: 20px;
+      text-align: center;
+      margin-bottom: 7px;
+    }
+
+    .login-description {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+
+    .login-container .field {
+      margin-bottom: 16px;
+    }
+
+    .login-container .field input {
+      padding: 12px;
+    }
+
+    .login-button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      font-size: 13px;
+    }
+
+    .login-switch {
+      text-align: center;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 22px;
+    }
+
+    .login-switch button {
+      color: var(--purple);
+      border: none;
+      background: transparent;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .login-switch button:hover {
+      color: #d4c1f5;
+      text-decoration: underline;
+    }
+
+    .login-feedback {
+      min-height: 17px;
+      color: #c5b0e9;
+      text-align: center;
+      font-size: 11px;
+      margin-top: 12px;
+    }
+
+    .login-footer {
+      border-top: 1px solid var(--border);
+      margin-top: 25px;
+      padding-top: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .login-footer .status {
+      display: inline-block;
+    }
+
+    @media(max-width:480px) {
+      .login-container {
+        padding: 28px 23px 20px;
+      }
+
+      .login-logo {
+        width: 85px;
+        height: 85px;
+      }
+    }
+
     @media(max-width:800px) {
       .sidebar {
         width: 210px;
@@ -667,18 +830,152 @@
         height: 48px;
       }
 
+      .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .logout-btn {
+        padding: 7px 13px;
+        color: #c5b0e9;
+        border-color: #665182;
+      }
+
+      .logout-btn:hover {
+        background: rgba(167, 139, 218, .14);
+        border-color: var(--purple);
+      }
+
       .sheet-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+
+    }
+
+    /* Identidade visual Arconte */
+
+    /* Título da barra lateral */
+    .brand h1 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--purple);
+      text-shadow: 0 0 15px rgba(167, 139, 218, .2);
+      white-space: nowrap;
+    }
+
+    /* Título da tela de login */
+    .login-brand h1 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--purple);
+      text-shadow: 0 0 15px rgba(167, 139, 218, .2);
+      margin: 8px 0;
     }
   </style>
 </head>
 
 <body>
-  <div class="app">
+  <div class="login-screen" id="loginScreen">
+
+    <div class="login-container">
+
+      <div class="login-brand">
+        <img src="assets/logo-arconte.png" alt="Logo Arconte" class="login-logo"
+          onerror="this.onerror=null; this.outerHTML='<span class=&quot;fallback&quot;>LOGO</span>'">
+
+        <h1>ARCONTE</h1>
+        <small>GERENCIADOR DE CAMPANHAS</small>
+      </div>
+
+      <!-- LOGIN -->
+
+      <div id="loginForm">
+
+        <h2>Bem-vindo, aventureiro.</h2>
+        <p class="login-description">
+          Entre em sua conta para continuar suas jornadas.
+        </p>
+
+        <div class="field">
+          <label>E-mail</label>
+          <input type="email" id="loginEmail" placeholder="seu@email.com">
+        </div>
+
+        <div class="field">
+          <label>Senha</label>
+          <input type="password" id="loginPassword" placeholder="Sua senha">
+        </div>
+
+        <button class="action login-button" onclick="login()">
+          Entrar
+        </button>
+
+        <div class="login-switch">
+          Ainda não possui uma conta?
+          <button onclick="showRegister()">Criar conta</button>
+        </div>
+
+      </div>
+
+      <!-- CADASTRO -->
+
+      <div id="registerForm" class="hidden">
+
+        <h2>Junte-se à aventura.</h2>
+        <p class="login-description">
+          Crie sua conta e comece a escrever sua própria história.
+        </p>
+
+        <div class="field">
+          <label>Nome</label>
+          <input type="text" id="registerName" placeholder="Seu nome">
+        </div>
+
+        <div class="field">
+          <label>E-mail</label>
+          <input type="email" id="registerEmail" placeholder="seu@email.com">
+        </div>
+
+        <div class="field">
+          <label>Senha</label>
+          <input type="password" id="registerPassword" placeholder="Crie uma senha">
+        </div>
+
+        <div class="field">
+          <label>Confirmar senha</label>
+          <input type="password" id="registerConfirm" placeholder="Repita sua senha">
+        </div>
+
+        <button class="action login-button" onclick="registerAccount()">
+          Criar minha conta
+        </button>
+
+        <div class="login-switch">
+          Já possui uma conta?
+          <button onclick="showLogin()">Voltar ao login</button>
+        </div>
+
+      </div>
+
+      <div class="login-feedback" id="loginFeedback"></div>
+
+      <div class="login-footer">
+        <span class="status">● Protótipo</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="app hidden" id="mainApp">
     <aside class="sidebar">
       <div class="brand">
-        <div class="logo" id="logoBox"><img src="assets/logo-arconte.png" alt="Logo"
+        <div class="logo" id="logoBox"><img src="assets/logo-arconte.png" alt="Logo Arconte"
             onerror="this.onerror=null; this.outerHTML='<span class=&quot;fallback&quot;>LOGO</span>'"> </div>
 
         <div>
@@ -717,9 +1014,12 @@
     <main class="main">
       <header class="topbar">
         <div class="breadcrumb">Arconte &nbsp; / &nbsp; <span id="breadcrumb">Visão geral</span></div>
-        <span class="status">● Protótipo</span>
-      </header>
 
+        <div class="topbar-actions">
+          <span class="status">● Protótipo</span>
+          <button class="action secondary logout-btn" onclick="logout()">↪ Sair</button>
+        </div>
+      </header>
       <div class="content">
 
         <section class="page active" id="dashboard">
@@ -1054,19 +1354,19 @@
 
   <script>
     let characters = [
-      {id: 1, name: "Aerendil", race: "Shadar-kai", class: "Mago", level: 3, hp: 18, maxHp: 18, NPC: false},
-      {id: 2, name: "Thorin", race: "Anão", class: "Guerreiro", level: 2, hp: 20, maxHp: 20, NPC: false}
+      { id: 1, name: "Aerendil", race: "Shadar-kai", class: "Mago", level: 3, hp: 18, maxHp: 18, NPC: false },
+      { id: 2, name: "Thorin", race: "Anão", class: "Guerreiro", level: 2, hp: 20, maxHp: 20, NPC: false }
     ];
 
     let campaigns = [
-      {id: 1, name: "A Queda de Valdoria", description: "Uma antiga ameaça desperta nas terras esquecidas.", status: "Ativa"},
-      {id: 2, name: "O Véu das Cinzas", description: "Uma jornada por reinos marcados pela guerra.", status: "Em preparação"}
+      { id: 1, name: "A Queda de Valdoria", description: "Uma antiga ameaça desperta nas terras esquecidas.", status: "Ativa" },
+      { id: 2, name: "O Véu das Cinzas", description: "Uma jornada por reinos marcados pela guerra.", status: "Em preparação" }
     ];
 
     let participants = [
-      {id: 1, name: "Aerendil", type: "Jogador", owner: "Rafael"},
-      {id: 2, name: "Thorin", type: "Jogador", owner: "Marcos"},
-      {id: 3, name: "Guardião das Ruínas", type: "NPC", owner: "Mestre"}
+      { id: 1, name: "Aerendil", type: "Jogador", owner: "Rafael" },
+      { id: 2, name: "Thorin", type: "Jogador", owner: "Marcos" },
+      { id: 3, name: "Guardião das Ruínas", type: "NPC", owner: "Mestre" }
     ];
 
     let maps = ["Floresta Esquecida"];
@@ -1083,6 +1383,86 @@
       settings: "Configurações"
     };
 
+    // AUTENTICAÇÃO DEMONSTRATIVA
+
+    let accountName = "Rafael Depaula";
+
+    function showRegister() {
+      document.getElementById("loginForm").classList.add("hidden");
+      document.getElementById("registerForm").classList.remove("hidden");
+      document.getElementById("loginFeedback").textContent = "";
+    }
+
+    function showLogin() {
+      document.getElementById("registerForm").classList.add("hidden");
+      document.getElementById("loginForm").classList.remove("hidden");
+      document.getElementById("loginFeedback").textContent = "";
+    }
+
+    function login() {
+      const email = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPassword").value;
+
+      if (!email || !password) {
+        document.getElementById("loginFeedback").textContent =
+          "Preencha seu e-mail e sua senha.";
+        return;
+      }
+
+      document.getElementById("loginScreen").classList.add("hidden");
+      document.getElementById("mainApp").classList.remove("hidden");
+
+      document.querySelector(".profile strong").textContent = accountName;
+      document.querySelector(".avatar").textContent =
+        accountName.charAt(0).toUpperCase();
+
+      navigate("dashboard");
+    }
+
+    function registerAccount() {
+      const name = document.getElementById("registerName").value.trim();
+      const email = document.getElementById("registerEmail").value.trim();
+      const password = document.getElementById("registerPassword").value;
+      const confirm = document.getElementById("registerConfirm").value;
+
+      const feedback = document.getElementById("loginFeedback");
+
+      if (!name || !email || !password || !confirm) {
+        feedback.textContent = "Preencha todos os campos.";
+        return;
+      }
+
+      if (password.length < 6) {
+        feedback.textContent = "A senha deve ter pelo menos 6 caracteres.";
+        return;
+      }
+
+      if (password !== confirm) {
+        feedback.textContent = "As senhas não coincidem.";
+        return;
+      }
+
+      accountName = name;
+
+      document.getElementById("loginEmail").value = email;
+      document.getElementById("loginPassword").value = "";
+
+      showLogin();
+
+      feedback.textContent = "Conta criada com sucesso! Agora faça seu login.";
+    }
+
+    function logout() {
+      const confirmar = confirm("Deseja realmente sair da sua conta?");
+
+      if (!confirmar) return;
+
+      document.getElementById("mainApp").classList.add("hidden");
+      document.getElementById("loginScreen").classList.remove("hidden");
+
+      showLogin();
+    }
+
     function navigate(id) {
       document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
       document.getElementById(id).classList.add("active");
@@ -1094,15 +1474,15 @@
       if (id === "maps") renderMaps();
       if (id === "campaign-detail") updateCampaignDetail();
       if (id === "player-detail") updatePlayerCharacters();
-      window.sxllTo(0, 0);
+      window.scrollTo(0, 0);
     }
 
     document.querySelectorAll(".nav button").forEach(button => {
       button.addEventListener("click", () => navigate(button.dataset.page));
     });
 
-    function openModal(id) {document.getElementById(id).classList.add("open");}
-    function closeModal(id) {document.getElementById(id).classList.remove("open");}
+    function openModal(id) { document.getElementById(id).classList.add("open"); }
+    function closeModal(id) { document.getElementById(id).classList.remove("open"); }
 
     function notify(message) {
       const toast = document.getElementById("toast");
@@ -1135,7 +1515,7 @@
     function saveCharacter() {
       const id = Number(document.getElementById("editCharacterId").value);
       const name = document.getElementById("charName").value.trim();
-      if (!name) {notify("Informe o nome do personagem."); return;}
+      if (!name) { notify("Informe o nome do personagem."); return; }
       const data = {
         name,
         race: document.getElementById("charRace").value || "Não definida",
@@ -1145,9 +1525,9 @@
       };
       if (id) {
         const c = characters.find(c => c.id === id);
-        Object.assign(c, data, {maxHp: data.hp, hp: Math.min(c.hp, data.hp)});
+        Object.assign(c, data, { maxHp: data.hp, hp: Math.min(c.hp, data.hp) });
       } else {
-        characters.push({id: Date.now(), ...data, maxHp: data.hp, NPC: false});
+        characters.push({ id: Date.now(), ...data, maxHp: data.hp, NPC: false });
       }
       closeModal("characterModal");
       renderCharacters();
@@ -1187,7 +1567,7 @@
       document.getElementById("sheetDescription").textContent = `${c.race} · ${c.class} · Nível ${c.level}`;
       document.getElementById("sheetHp").textContent = `${c.hp} / ${c.maxHp}`;
       document.getElementById("sheetInfo").textContent = `${c.race} · ${c.class} · Nível ${c.level}`;
-      document.getElementById("sheetAbilities").innerHTML = [a
+      document.getElementById("sheetAbilities").innerHTML = [
         ["FOR", 12], ["DES", 14], ["CON", 13], ["INT", 16], ["SAB", 12], ["CAR", 10]
       ].map(([name, value]) => `<div class="ability"><strong>${value}</strong><small>${name}</small></div>`).join("");
       navigate("character-sheet");
@@ -1212,7 +1592,7 @@
 
     function saveCampaign() {
       const name = document.getElementById("campaignName").value.trim();
-      if (!name) {notify("Informe o nome da campanha."); return;}
+      if (!name) { notify("Informe o nome da campanha."); return; }
       campaigns.push({
         id: Date.now(),
         name,
@@ -1260,7 +1640,7 @@
 
     function saveParticipant() {
       const name = document.getElementById("participantName").value.trim();
-      if (!name) {notify("Informe o nome do personagem."); return;}
+      if (!name) { notify("Informe o nome do personagem."); return; }
       participants.push({
         id: Date.now(), name,
         type: document.getElementById("participantType").value,
@@ -1307,7 +1687,7 @@
       const qty = Math.max(1, Math.min(100, Number(document.getElementById("diceQty").value) || 1));
       const sides = Number(document.getElementById("diceType").value);
       const modifier = Number(document.getElementById("diceModifier").value) || 0;
-      const rolls = Array.from({length: qty}, () => Math.floor(Math.random() * sides) + 1);
+      const rolls = Array.from({ length: qty }, () => Math.floor(Math.random() * sides) + 1);
       const total = rolls.reduce((a, b) => a + b, 0) + modifier;
       document.getElementById("diceTotal").textContent = total;
       document.getElementById("diceBreakdown").textContent =
