@@ -43,11 +43,13 @@ Arconte poderá receber suporte a outros sistemas de RPG além de D&D, novas fer
 - https://www.ic.unicamp.br/~rodolfo/Cursos/verilog/MaquinasDeEstados/
 
 > Referências para o desenvolvimento do protótipo
+
 - https://devdocs.io/html/
 - https://www.w3schools.com/
 - https://devdocs.io/css/
 - https://devdocs.io/javascript/
 
+> O protótipo foi desenvolvido utilizando HTML, CSS e JavaScript, com o Visual Studio Code como ambiente de desenvolvimento.
 
 ## Declaração de uso de Inteligência Artificial
 
