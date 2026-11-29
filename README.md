@@ -23,7 +23,7 @@ O sistema contará com diferentes permissões para jogadores e mestres, permitin
 
 A documentação completa do projeto, incluindo descrição do sistema, requisitos, regras de negócio, casos de uso, diagramas UML e protótipos, pode ser acessada abaixo:
 
-- [Documentação do Projeto](Documentação%20do%20Projeto.md)
+- [Documentação do Projeto](./docs/Documentação%20do%20Projeto.md)
 
 ## Conclusões
 O desenvolvimento do Arconte trouxe alguns desafios, principalmente na definição das funcionalidades e na organização das responsabilidades de cada parte do sistema. Um dos pontos que exigiu mais atenção foi transformar a ideia inicial de uma plataforma de gerenciamento de campanhas de RPG em uma estrutura bem definida, considerando as necessidades de jogadores e mestres, além da relação entre personagens, campanhas, participantes e mapas.
