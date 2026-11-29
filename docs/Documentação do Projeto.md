@@ -79,3 +79,95 @@ As funcionalidades contempladas pelo sistema serão:
 Protótipo demonstrativo mockup visual do projeto destacando suas funcionalidades
 
 > - [Site HTML protótipo](/prototipo/arconte.html)
+
+# 4. Fluxo de utilização do protótipo (prints)
+
+A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilização de cada funcionalidade do sistema.
+
+## 4.1. Autenticação
+
+> Tela inicial de login, onde o usuário acessa sua conta com e-mail e senha.
+
+![Login](./prototipo/screenshots/login.png)
+
+> Cadastro de nova conta para novos aventureiros.
+
+![Registro](./prototipo/screenshots/registrar.png)
+
+## 4.2. Menu principal
+
+> Dashboard após o login, com resumo de personagens e campanhas, acesso rápido e aventuras recentes.
+
+![Menu principal](./prototipo/screenshots/menu-principal.png)
+
+## 4.3. Gerenciamento de personagens
+
+> Lista de personagens do usuário, com busca e criação de novos personagens.
+
+![Personagens](./prototipo/screenshots/personagens.png)
+
+> Formulário de criação de personagem, com nome, raça, classe, nível e pontos de vida.
+
+![Novo personagem](./prototipo/screenshots/novo-personagem.png)
+
+> Ficha de personagem, com atributos, informações gerais e pontos de vida.
+
+![Ficha de personagem](./prototipo/screenshots/ficha-personagem.png)
+
+> Edição da ficha de personagem.
+
+![Ficha em edição](./prototipo/screenshots/ficha-edicao.png)
+
+## 4.4. Campanhas — participante
+
+> Lista das campanhas em que o usuário participa como jogador.
+
+![Participações](./prototipo/screenshots/participacoes.png)
+
+> Acesso à campanha em que o usuário é jogador.
+
+![Acessar campanha](./prototipo/screenshots/acessar-campanha.png)
+
+## 4.5. Campanhas — mestre
+
+> Lista das campanhas administradas pelo usuário como mestre, com opção de criar novas.
+
+![Mestragens](./prototipo/screenshots/mestragens.png)
+
+> Formulário de criação de nova campanha, com nome e descrição.
+
+![Criar campanha](./prototipo/screenshots/criar-campanha.png)
+
+> Página de detalhes e administração da campanha selecionada.
+
+![Detalhes da campanha](./prototipo/screenshots/detalhes-campanha.png)
+
+> Gerenciamento dos participantes e NPCs da campanha, com filtros por tipo.
+
+![Lista de participantes](./prototipo/screenshots/lista-participantes.png)
+
+> Menu para adicionar um personagem de jogador ou NPC à campanha.
+
+![Adicionar participante](./prototipo/screenshots/adicionar-personagem.png)
+
+## 4.6. Mapas
+
+> Gerenciamento dos mapas da campanha, com envio de novas imagens.
+
+![Gerenciar mapas](./prototipo/screenshots/gerenciar-mapas.png)
+
+> Mapa interativo da aventura, com marcadores arrastáveis de personagens e NPCs.
+
+![Mapa](./prototipo/screenshots/mapa.png)
+
+## 4.7. Rolagem de dados
+
+> Ferramenta de rolagem de dados (D4 a D100), com quantidade e modificador.
+
+![Dados](./prototipo/screenshots/dados.png)
+
+## 4.8. Configurações
+
+> Configurações da conta do usuário.
+
+![Configurações](./prototipo/screenshots/configuracoes.png)
