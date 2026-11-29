@@ -55,4 +55,7 @@ Foi utilizada a ferramenta ChatGPT, da OpenAI, modelo GPT-6, como apoio durante 
 
 A ferramenta foi utilizada para auxiliar na estruturação do sistema, e na elaboração inicial do projeto, além de dar total suporte para a elaboração do script Web do protótipo do projeto.
 
+O uso da ferramenta também contribuiu para compreender melhor a organização da documentação, a relação entre os diferentes artefatos UML e a estruturação de interfaces web, permitindo avaliar criticamente as sugestões recebidas e adaptá-las às decisões do projeto.
+
 As sugestões geradas foram analisadas e adaptadas conforme as decisões e necessidades do projeto, sendo o desenvolvedor responsável pela revisão e validação do conteúdo apresentado.
+
