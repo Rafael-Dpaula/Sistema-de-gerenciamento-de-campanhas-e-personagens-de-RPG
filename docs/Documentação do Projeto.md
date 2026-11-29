@@ -1,3 +1,33 @@
+# Documentação do Projeto
+## Índice
+
+1. [Descrição e delimitação do escopo](#1-descrição-e-delimitação-do-escopo)
+   - [1.1. Descrição do sistema](#11-descrição-do-sistema)
+   - [1.2. Delimitação do escopo](#12-delimitação-do-escopo)
+
+2. [Análise do projeto](#2-análise-do-projeto)
+   - [2.1. Levantamento de requisitos](#21-levantamento-de-requisitos)
+   - [2.2. Diagrama de Casos de Uso](#22-diagrama-de-casos-de-uso)
+   - [2.3. Documentação do diagrama de Casos de Uso](#23-documentação-do-diagrama-de-casos-de-uso)
+
+3. [Fase de Projeto](#3-fase-de-projeto)
+   - [3.1. Diagrama de Classes Conceitual](#31-diagrama-de-classes-conceitual)
+   - [3.2. Diagrama de Classes de Domínio](#32-diagrama-de-classes-de-domínio)
+   - [3.3. Diagrama de Estado de Máquina](#33-diagrama-de-estado-de-máquina)
+
+4. [Protótipo do projeto](#protótipo-do-projeto)
+   - [Mapa do site](#mapa-do-site-detalhando-a-estrutura-de-navegação-do-protótipo)
+
+5. [Fluxo de utilização do protótipo (prints)](#4-fluxo-de-utilização-do-protótipo-prints)
+   - [Autenticação](#autenticação)
+   - [Menu principal](#menu-principal)
+   - [Gerenciamento de personagens](#gerenciamento-de-personagens)
+   - [Campanhas — participante](#campanhas--participante)
+   - [Campanhas — mestre](#campanhas--mestre)
+   - [Mapas](#mapas)
+   - [Rolagem de dados](#rolagem-de-dados)
+   - [Configurações](#configurações)
+
 # 1. Descrição e delimitação do escopo
 
 ## 1.1. Descrição do sistema
