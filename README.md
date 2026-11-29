@@ -26,11 +26,16 @@ A documentação completa do projeto, incluindo descrição do sistema, requisit
 - [Documentação do Projeto](Documentação%20do%20Projeto.md)
 
 ## Conclusões
+O desenvolvimento do Arconte trouxe alguns desafios, principalmente na definição das funcionalidades e na organização das responsabilidades de cada parte do sistema. Um dos pontos que exigiu mais atenção foi transformar a ideia inicial de uma plataforma de gerenciamento de campanhas de RPG em uma estrutura bem definida, considerando as necessidades de jogadores e mestres, além da relação entre personagens, campanhas, participantes e mapas.
+
+A elaboração dos diagramas e a definição dos requisitos ajudaram a visualizar o funcionamento do sistema antes de sua implementação, tornando mais claras as relações entre as funcionalidades e os elementos que compõem a plataforma. Também ficou evidente como decisões tomadas durante a análise influenciam diretamente a organização e o desenvolvimento do sistema.
+
+Arconte poderá receber suporte a outros sistemas de RPG além de D&D, novas ferramentas para auxiliar durante as partidas, como controle de combate e movimentação baseada nos atributos dos personagens, além de melhorias na personalização de mapas e na interação entre os participantes. Dessa forma, o projeto apresenta uma base que pode ser expandida gradualmente, acompanhando novas necessidades e possibilidades de desenvolvimento.
 
 ## Declaração de uso de Inteligência Artificial
 
 Foi utilizada a ferramenta ChatGPT, da OpenAI, modelo GPT-6, como apoio durante a elaboração e organização da documentação do projeto.
 
-A ferramenta foi utilizada para auxiliar na estruturação do sistema, e na elaboração inicial do projeto.
+A ferramenta foi utilizada para auxiliar na estruturação do sistema, e na elaboração inicial do projeto, além de dar total suporte para a elaboração do script Web do protótipo do projeto.
 
 As sugestões geradas foram analisadas e adaptadas conforme as decisões e necessidades do projeto, sendo o desenvolvedor responsável pela revisão e validação do conteúdo apresentado.

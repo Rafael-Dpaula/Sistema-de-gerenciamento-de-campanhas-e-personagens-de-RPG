@@ -76,4 +76,6 @@ As funcionalidades contempladas pelo sistema serão:
 ![diagrama](./diagramas/diagrama-estado-maquina-campanha.svg)
 
 # Protótipo do projeto
-> Protótipo demonstrativo visual do projeto destacando suas funcionalidades
+Protótipo demonstrativo mockup visual do projeto destacando suas funcionalidades
+
+> - [Site HTML protótipo](/prototipo/arconte.html)
