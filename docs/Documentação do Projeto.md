@@ -78,7 +78,8 @@ As funcionalidades contempladas pelo sistema serão:
 # Protótipo do projeto
 Protótipo demonstrativo mockup visual do projeto destacando suas funcionalidades
 
-> - [Site HTML protótipo](/prototipo/arconte.html)
+> - [Site HTML protótipo](https://rafael-dpaula.github.io/Sistema-de-gerenciamento-de-campanhas-e-personagens-de-RPG/prototipo/)
+> - [Código Fonte(Source) do protótipo](./prototipo/index.html)
 
 # 4. Fluxo de utilização do protótipo (prints)
 
