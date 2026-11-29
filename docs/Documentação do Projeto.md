@@ -78,6 +78,9 @@ As funcionalidades contempladas pelo sistema serão:
 # Protótipo do projeto
 Protótipo demonstrativo mockup visual do projeto destacando suas funcionalidades
 
+###### Mapa do site detalhando a estrutura de navegação do protótipo
+![mapa do site](./prototipo/mapa-site.svg)
+
 > - [Site HTML protótipo](https://rafael-dpaula.github.io/Sistema-de-gerenciamento-de-campanhas-e-personagens-de-RPG/prototipo/)
 > - [Código Fonte(Source) do protótipo](./prototipo/index.html)
 
