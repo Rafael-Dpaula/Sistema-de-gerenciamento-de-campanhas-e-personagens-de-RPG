@@ -32,6 +32,23 @@ A elaboração dos diagramas e a definição dos requisitos ajudaram a visualiza
 
 Arconte poderá receber suporte a outros sistemas de RPG além de D&D, novas ferramentas para auxiliar durante as partidas, como controle de combate e movimentação baseada nos atributos dos personagens, além de melhorias na personalização de mapas e na interação entre os participantes. Dessa forma, o projeto apresenta uma base que pode ser expandida gradualmente, acompanhando novas necessidades e possibilidades de desenvolvimento.
 
+# Referências
+> Ferramenta utilizada para os diagramas
+- Mermaid: https://mermaid.js.org/
+
+> Referências para a modelagem dos diagramas
+- https://visuresolutions.com/pt/alm-guide/functional-requirements/
+- https://lucid.co/pt/diagrama/uml/tutorial-de-diagrama-de-caso-de-uso
+- https://www.devmedia.com.br/orientacoes-basicas-na-elaboracao-de-um-diagrama-de-classes/37224
+- https://www.ic.unicamp.br/~rodolfo/Cursos/verilog/MaquinasDeEstados/
+
+> Referências para o desenvolvimento do protótipo
+- https://devdocs.io/html/
+- https://www.w3schools.com/
+- https://devdocs.io/css/
+- https://devdocs.io/javascript/
+
+
 ## Declaração de uso de Inteligência Artificial
 
 Foi utilizada a ferramenta ChatGPT, da OpenAI, modelo GPT-6, como apoio durante a elaboração e organização da documentação do projeto.
