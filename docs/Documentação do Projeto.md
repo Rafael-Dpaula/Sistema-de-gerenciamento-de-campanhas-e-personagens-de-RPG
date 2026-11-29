@@ -88,7 +88,7 @@ Protótipo demonstrativo mockup visual do projeto destacando suas funcionalidade
 
 A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilização de cada funcionalidade do sistema.
 
-## 4.1. Autenticação
+### Autenticação
 
 > Tela inicial de login, onde o usuário acessa sua conta com e-mail e senha.
 
@@ -98,13 +98,13 @@ A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilizaç�
 
 ![Registro](./prototipo/screenshots/registrar.png)
 
-## 4.2. Menu principal
+### Menu principal
 
 > Dashboard após o login, com resumo de personagens e campanhas, acesso rápido e aventuras recentes.
 
 ![Menu principal](./prototipo/screenshots/menu-principal.png)
 
-## 4.3. Gerenciamento de personagens
+### Gerenciamento de personagens
 
 > Lista de personagens do usuário, com busca e criação de novos personagens.
 
@@ -122,7 +122,7 @@ A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilizaç�
 
 ![Ficha em edição](./prototipo/screenshots/ficha-edicao.png)
 
-## 4.4. Campanhas — participante
+### Campanhas — participante
 
 > Lista das campanhas em que o usuário participa como jogador.
 
@@ -132,7 +132,7 @@ A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilizaç�
 
 ![Acessar campanha](./prototipo/screenshots/acessar-campanha.png)
 
-## 4.5. Campanhas — mestre
+### Campanhas — mestre
 
 > Lista das campanhas administradas pelo usuário como mestre, com opção de criar novas.
 
@@ -154,7 +154,7 @@ A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilizaç�
 
 ![Adicionar participante](./prototipo/screenshots/adicionar-personagem.png)
 
-## 4.6. Mapas
+### Mapas
 
 > Gerenciamento dos mapas da campanha, com envio de novas imagens.
 
@@ -164,13 +164,13 @@ A seguir, as telas do protótipo organizadas de acordo com o fluxo de utilizaç�
 
 ![Mapa](./prototipo/screenshots/mapa.png)
 
-## 4.7. Rolagem de dados
+### Rolagem de dados
 
 > Ferramenta de rolagem de dados (D4 a D100), com quantidade e modificador.
 
 ![Dados](./prototipo/screenshots/dados.png)
 
-## 4.8. Configurações
+### Configurações
 
 > Configurações da conta do usuário.
 
