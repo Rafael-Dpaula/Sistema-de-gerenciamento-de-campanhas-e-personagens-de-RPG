@@ -17,16 +17,15 @@
 
 4. [Protótipo do projeto](#protótipo-do-projeto)
    - [Mapa do site](#mapa-do-site-detalhando-a-estrutura-de-navegação-do-protótipo)
-
-5. [Fluxo de utilização do protótipo (prints)](#4-fluxo-de-utilização-do-protótipo-prints)
-   - [Autenticação](#autenticação)
-   - [Menu principal](#menu-principal)
-   - [Gerenciamento de personagens](#gerenciamento-de-personagens)
-   - [Campanhas — participante](#campanhas--participante)
-   - [Campanhas — mestre](#campanhas--mestre)
-   - [Mapas](#mapas)
-   - [Rolagem de dados](#rolagem-de-dados)
-   - [Configurações](#configurações)
+   - [4.1 Fluxo de utilização do protótipo (prints)](#4-fluxo-de-utilização-do-protótipo-prints)
+      - [Autenticação](#autenticação)
+      - [Menu principal](#menu-principal)
+      - [Gerenciamento de personagens](#gerenciamento-de-personagens)
+      - [Campanhas — participante](#campanhas--participante)
+      - [Campanhas — mestre](#campanhas--mestre)
+      - [Mapas](#mapas)
+      - [Rolagem de dados](#rolagem-de-dados)
+      - [Configurações](#configurações)
 
 # 1. Descrição e delimitação do escopo
 
