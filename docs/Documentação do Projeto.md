@@ -17,7 +17,7 @@
 
 4. [Protótipo do projeto](#protótipo-do-projeto)
    - [Mapa do site](#mapa-do-site-detalhando-a-estrutura-de-navegação-do-protótipo)
-   - [4.1 Fluxo de utilização do protótipo (prints)](#4-fluxo-de-utilização-do-protótipo-prints)
+   - [4.1 Fluxo de utilização do protótipo (prints)](#41-fluxo-de-utilização-do-protótipo-prints)
       - [Autenticação](#autenticação)
       - [Menu principal](#menu-principal)
       - [Gerenciamento de personagens](#gerenciamento-de-personagens)
